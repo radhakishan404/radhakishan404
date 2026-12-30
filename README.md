@@ -22,6 +22,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radhakishanjangid)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:radhakishanjangid404@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radhakishan404)
+[![Sponsor](https://img.shields.io/badge/Sponsor-SSHipIt-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/radhakishan404)
 [![DEV](https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/radhakishanjangid404)
 
 <br/>
@@ -118,7 +119,7 @@ I care about systems that stay maintainable as they grow — feature-modular Rea
 
 **What I Learned:** Designing for other developers' machines means defensive defaults and clear failure output matter more than feature count — the tool has to fail loudly and recover predictably.
 
-[![Site](https://img.shields.io/badge/Live-10B981?style=flat-square&logo=vercel&logoColor=white)](https://sshipit.vercel.app/) [![Repo](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/radhakishan404/sshipit)
+[![Site](https://img.shields.io/badge/Live-10B981?style=flat-square&logo=vercel&logoColor=white)](https://sshipit.vercel.app/) [![Repo](https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/radhakishan404/sshipit) [![Sponsor](https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/radhakishan404)
 
 </details>
 
